@@ -1,295 +1,37 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <p>
+            Feel free to contact me for internships,
+            collaborations, and professional opportunities.
+        </p>
 
-    <title>Sarfraz Zardari | Official Portfolio</title>
+        <div class="contact-item">
+            <h3>Email Address</h3>
+            <a href="mailto:Sarfrazzardari272@gmail.com">
+                Sarfrazzardari272@gmail.com
+            </a>
+        </div>
 
-    <meta name="description" content="Official portfolio of Sarfraz Zardari, BS Artificial Intelligence student at University of Sindh.">
+        <div class="contact-item">
+            <h3>Location</h3>
+            <p>Jamshoro, Sindh, Pakistan</p>
+        </div>
 
-    <link rel="stylesheet" href="style.css">
-</head>
+        <div class="contact-item">
+            <h3>LinkedIn</h3>
+            <a href="https://www.linkedin.com/" target="_blank">
+                Visit My LinkedIn
+            </a>
+        </div>
 
-<body>
-
-    <!-- NAVBAR -->
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">SZ<span>.</span></a>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-
-            <a href="#contact" class="nav-btn">Let's Connect</a>
-
-            <button class="menu-btn" id="menuBtn"
-                    aria-label="Toggle navigation">☰</button>
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- HERO -->
-        <section id="home" class="hero">
-            <div class="hero-content">
-
-                <p class="welcome">WELCOME TO MY OFFICIAL WEBSITE</p>
-
-                <h1>Hi, I'm <span>Sarfraz Zardari</span></h1>
-
-                <h2>Artificial Intelligence Student</h2>
-
-                <p class="hero-description">
-                    Passionate about Artificial Intelligence,
-                    Machine Learning, Python Programming and
-                    developing innovative technology solutions.
-                    Always learning, building and exploring new ideas.
-                </p>
-
-                <div class="hero-buttons">
-                    <a href="#projects" class="primary-btn">
-                        Explore My Work
-                    </a>
-
-                    <a href="#about" class="secondary-btn">
-                        About Me
-                    </a>
-                </div>
-
-                <div class="social-links">
-                    <a href="https://www.linkedin.com/"
-                       target="_blank" rel="noopener noreferrer">LinkedIn</a>
-
-                    <a href="https://github.com/"
-                       target="_blank" rel="noopener noreferrer">GitHub</a>
-                </div>
-            </div>
-
-            <div class="hero-image">
-                <div class="profile-placeholder">
-                    <img src="images/sarfraz.jpg"
-                         alt="Sarfraz Zardari">
-                </div>
-                <div class="image-glow"></div>
-            </div>
-        </section>
-
-        <!-- ABOUT -->
-        <section id="about" class="section">
-            <p class="section-label">GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-
-            <div class="about-content">
-                <p>
-                    I am Sarfraz Zardari, a BS Artificial Intelligence
-                    student at the University of Sindh, Jamshoro.
-                    I have a strong interest in Artificial Intelligence,
-                    Machine Learning, Programming and Cyber Security.
-                </p>
-
-                <p>
-                    I enjoy working on practical projects and
-                    continuously improving my technical knowledge.
-                    My goal is to develop useful technology solutions
-                    and build a successful career in the IT industry.
-                </p>
-
-                <div class="about-stats">
-                    <div>
-                        <h3>3.44</h3>
-                        <p>CGPA</p>
-                    </div>
-
-                    <div>
-                        <h3>BS AI</h3>
-                        <p>Degree Program</p>
-                    </div>
-
-                    <div>
-                        <h3>AI/IT</h3>
-                        <p>Career Interest</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SKILLS -->
-        <section id="skills" class="section">
-            <p class="section-label">MY EXPERTISE</p>
-            <h2>Technical <span>Skills</span></h2>
-
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Python</h3>
-                    <p>Programming and AI development</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>C Programming</h3>
-                    <p>Programming fundamentals</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>C++</h3>
-                    <p>Object-oriented programming</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Artificial Intelligence</h3>
-                    <p>AI concepts and applications</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Machine Learning</h3>
-                    <p>Predictive model development</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Cyber Security</h3>
-                    <p>Security fundamentals</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>OpenMP</h3>
-                    <p>Parallel programming</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS -->
-        <section id="projects" class="section">
-            <p class="section-label">MY RECENT WORK</p>
-            <h2>Featured <span>Projects</span></h2>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <div class="project-number">01</div>
-                    <h3>Smart Parking System</h3>
-
-                    <p>
-                        An AI-based parking management project
-                        that detects vehicles and identifies
-                        available and occupied parking spaces.
-                    </p>
-
-                    <span>Python | YOLO | Computer Vision</span>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-number">02</div>
-                    <h3>Fruit Detection System</h3>
-
-                    <p>
-                        A computer vision application designed
-                        to identify fruits using an object
-                        detection model.
-                    </p>
-
-                    <span>Python | YOLOv8 | AI</span>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-number">03</div>
-                    <h3>Fake Job Detector</h3>
-
-                    <p>
-                        A machine learning application that
-                        classifies job postings as potentially
-                        fake or genuine.
-                    </p>
-
-                    <span>Python | ML | Streamlit</span>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- EDUCATION -->
-        <section id="education" class="section">
-            <p class="section-label">MY ACADEMIC JOURNEY</p>
-            <h2>My <span>Education</span></h2>
-
-            <div class="education-list">
-
-                <div class="education-card">
-                    <span class="education-year">CURRENT</span>
-                    <h3>BS Artificial Intelligence</h3>
-                    <p>University of Sindh, Jamshoro</p>
-                    <p>6th Semester | CGPA: 3.44</p>
-                </div>
-
-                <div class="education-card">
-                    <span class="education-year">COMPLETED</span>
-                    <h3>Associate Degree in Commerce</h3>
-                    <p>Shaheed Benazir Bhutto University, Nawabshah</p>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CERTIFICATES -->
-        <section id="certificates" class="section">
-            <p class="section-label">MY LEARNING JOURNEY</p>
-            <h2>Courses & <span>Certificates</span></h2>
-
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <h3>Cyber Security</h3>
-                    <p>Course completed</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Python Programming</h3>
-                    <p>Course completed</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section id="contact" class="section">
-            <p class="section-label">LET'S CONNECT</p>
-            <h2>Contact <span>Me</span></h2>
-
-            <p class="section-description">
-                Interested in AI projects, technology,
-                collaboration or internship opportunities?
-                Feel free to connect with me.
-            </p>
-
-            <div class="contact-links">
-                <a href="https://www.linkedin.com/"
-                   target="_blank" rel="noopener noreferrer">
-                    LinkedIn Profile
-                </a>
-
-                <a href="https://github.com/"
-                   target="_blank" rel="noopener noreferrer">
-                    GitHub Profile
-                </a>
-
-                <a href="mailto:YOUR_EMAIL@example.com">
-                    Send Email
-                </a>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer>
-        <p>© <span id="year"></span> Sarfraz Zardari. All Rights Reserved.</p>
-        <p>Designed with passion for technology.</p>
-    </footer>
-
-    <script src="script.js"></script>
-
-</body>
-</html>
+        <div class="contact-item">
+            <h3>GitHub</h3>
+            <a href="https://github.com/2K24AIE56"
+               target="_blank">
+                Visit My GitHub
+            </a>
+        </div>
+    </div>
+</section>
